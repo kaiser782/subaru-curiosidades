@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>10 Curiosidades: Natsuki Subaru</title>
+    <link href="https://fonts.googleapis.com/css2?family=Silkscreen&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --azul-subaru: #0077be;
+            --amarelo-verao: #ffdb58;
+            --laranja-sol: #ff8c00;
+            --ceu-claro: #87CEEB;
+        }
+
+        body {
+            background: linear-gradient(180deg, var(--ceu-claro) 0%, var(--amarelo-verao) 100%);
+            color: #222;
+            font-family: 'Silkscreen', cursive;
+            margin: 0;
+            padding: 20px;
+            min-height: 100vh;
+            cursor: url('https://cur.cursors-4u.net/anime/ani-12/ani1157.cur'), auto;
+        }
+
+        .container {
+            max-width: 850px;
+            margin: 0 auto;
+            background: rgba(255, 255, 255, 0.9);
+            padding: 30px;
+            border-radius: 10px;
+            border: 6px solid var(--azul-subaru);
+            box-shadow: 12px 12px 0px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            color: var(--azul-subaru);
+            text-align: center;
+            text-shadow: 3px 3px var(--amarelo-verao);
+            border-bottom: 5px solid var(--laranja-sol);
+            padding-bottom: 15px;
+            font-size: 2em;
+        }
+
+        .grid-curiosidades {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .curiosidade-card {
+            background: #fff;
+            border: 3px solid var(--azul-subaru);
+            padding: 15px;
+            position: relative;
+            transition: transform 0.2s;
+        }
+
+        .curiosidade-card:hover {
+            transform: scale(1.02);
+            background: #f0faff;
+        }
+
+        .curiosidade-card::before {
+            content: '⭐';
+            position: absolute;
+            right: 10px;
+            top: -10px;
+            background: white;
+        }
+
+        .numero {
+            color: var(--laranja-sol);
+            font-size: 1.2em;
+            margin-right: 10px;
+        }
+
+        .destaque {
+            color: var(--azul-subaru);
+            border-bottom: 2px ridge var(--amarelo-verao);
+        }
+
+        .decoracao-meio {
+            text-align: center;
+            font-size: 2.5em;
+            margin: 30px 0;
+        }
+
+        /* IMAGEM FINAL (SEM ALTERAR O RESTO) */
+        .imagem-final {
+            margin: 30px 0;
+            text-align: center;
+        }
+
+        .imagem-final img {
+            max-width: 100%;
+            border: 6px solid var(--azul-subaru);
+            border-radius: 10px;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 40px;
+            background: var(--azul-subaru);
+            color: white;
+            padding: 20px;
+            border: 4px solid var(--laranja-sol);
+            font-size: 1.1em;
+        }
+
+        .footer span {
+            display: block;
+            margin-top: 5px;
+            color: var(--amarelo-verao);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>🌴 SUBARU: ESPECIAL DE VERÃO ☀️</h1>
+
+        <div class="decoracao-meio">🌊 🍦 🦀</div>
+
+        <div class="grid-curiosidades">
+            <div class="curiosidade-card">
+                <span class="numero">01.</span> O nome <span class="destaque">Subaru</span> vem das Plêiades (Sete Irmãs), ligadas simbolicamente às sete bruxas.
+            </div>
+
+            <div class="curiosidade-card">
+                <span class="numero">02.</span> Subaru é habilidoso em <span class="destaque">costura e tricô</span>, tendo feito um boneco da Emilia.
+            </div>
+
+            <div class="curiosidade-card">
+                <span class="numero">03.</span> Seu olhar intimidador vem de seu pai, o que frequentemente causa mal-entendidos.
+            </div>
+
+            <div class="curiosidade-card">
+                <span class="numero">04.</span> Seu aniversário é em <span class="destaque">1º de abril</span>, escolhido pelo autor de forma irônica.
+            </div>
+
+            <div class="curiosidade-card">
+                <span class="numero">05.</span> Ele treinava calistenia diariamente, conseguindo fazer mais de <span class="destaque">100 flexões</span>.
+            </div>
+
+            <div class="curiosidade-card">
+                <span class="numero">06.</span> Possui afinidade com <span class="destaque">Magia Yin</span>, apesar de seu portão ser frágil.
+            </div>
+
+            <div class="curiosidade-card">
+                <span class="numero">07.</span> É surpreendentemente bom cozinhando pratos simples do dia a dia.
+            </div>
+
+            <div class="curiosidade-card">
+                <span class="numero">08.</span> Seu celular lembra um <span class="destaque">Nokia</span>, famoso por sua resistência.
+            </div>
+
+            <div class="curiosidade-card">
+                <span class="numero">09.</span> Ele chama seu estilo de luta improvisado de “Parkour de Combate”.
+            </div>
+
+            <div class="curiosidade-card">
+                <span class="numero">10.</span> Seu maior medo não é morrer, mas ser <span class="destaque">esquecido</span>.
+            </div>
+        </div>
+
+        <div class="decoracao-meio">🍹 🏄‍♂️ 🏖️</div>
+
+        <!-- IMAGEM INSERIDA -->
+        <div class="imagem-final">
+            <img src="subaru-verao.jpg" alt="Subaru em clima de verão">
+        </div>
+
+        <div class="footer">
+            ICE MAIOR FÃ DE RE:ZERO
+            <span>⚓ "Começar do zero em um novo mundo!" ⚓</span>
+        </div>
+    </div>
+
+</body>
+</html>
